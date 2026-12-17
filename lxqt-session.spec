@@ -1,7 +1,7 @@
 #define git 0
 
 Name: lxqt-session
-Version: 2.4.0
+Version: 2.5.0
 %if 0%{?git:1}
 Release: 1.%git.2
 Source0: %{name}-%{git}.tar.xz
